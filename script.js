@@ -19,3 +19,9 @@ contactForm.addEventListener("submit", function(event) {
         contactForm.reset();
     }
 });
+// Dark and light mode feature
+const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", function() {
+    document.body.classList.toggle("dark-mode");
+});
