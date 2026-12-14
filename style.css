@@ -1,0 +1,49 @@
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    color: #ffffff;
+    background-color: #243b55;
+    padding: 30px;
+}
+
+/* Section headings */
+h2 {
+    color: #243b55;
+    margin-top: 25px;
+}
+
+/* Paragraphs */
+p {
+    margin: 10px 0;
+}
+
+/* Skills list */
+ul {
+    margin-left: 25px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
