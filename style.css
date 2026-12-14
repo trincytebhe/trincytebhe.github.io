@@ -47,3 +47,20 @@ ul {
         font-size: 24px;
     }
 }
+/* Navigation menu */
+nav {
+    background-color: #243b55;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f4c542;
+}
