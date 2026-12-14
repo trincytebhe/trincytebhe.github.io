@@ -1,4 +1,5 @@
 // Select the message area
+const contactForm = document.getElementById("contactForm");
 const formMessage = document.getElementById("formMessage");
 
 // Validate the contact form
