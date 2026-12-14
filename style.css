@@ -59,14 +59,27 @@ nav a {
     text-decoration: none;
     margin: 0 15px;
     font-weight: bold;
+}}
+
+.dark-mode h1 {
+    background-color: #111;
 }
-// Dark and light mode feature
-const themeToggle = document.getElementById("themeToggle");
 
-themeToggle.addEventListener("click", function() {
-    document.body.classList.toggle("dark-mode");
-});
+.dark-mode h2 {
+    color: #f4c542;
+}
 
-nav a:hover {
+.dark-mode nav {
+    background-color: #111;
+}
+
+.dark-mode p {
+    color: white;
+}
+
+.dark-mode li {
+    color: white;
+}
+
     color: #f4c542;
 }
