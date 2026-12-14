@@ -60,6 +60,12 @@ nav a {
     margin: 0 15px;
     font-weight: bold;
 }
+// Dark and light mode feature
+const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", function() {
+    document.body.classList.toggle("dark-mode");
+});
 
 nav a:hover {
     color: #f4c542;
